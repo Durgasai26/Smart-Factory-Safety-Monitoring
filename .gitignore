@@ -1,0 +1,20 @@
+# Datasets
+factory_dataset/
+factory_dataset_balanced/
+cropped_dataset/
+cropped_factory_dataset/
+Smart Factory Safety Monitoring project/
+
+# Models
+*.pt
+*.h5
+*.keras
+
+# Training outputs
+runs/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Zip files
+*.zip
